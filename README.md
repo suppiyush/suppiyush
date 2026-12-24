@@ -1,5 +1,7 @@
 # Hi, I'm Piyush
 
+I build backend systems that keep working when things fail.
+
 ## Projects
 
 **[DeployJS](https://github.com/suppiyush/deploy-js)**: turns a GitHub repo into a live React site.<br>
