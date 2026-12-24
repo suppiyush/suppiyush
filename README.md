@@ -1,19 +1,14 @@
 # Hi, I'm Piyush
 
-I study at LNMIIT, Jaipur, and like building backend systems: queues, databases, failure handling and, lately, the infrastructure behind LLMs.
-
 ## Projects
 
-**[DeployJS](https://github.com/suppiyush/deploy-js)**: paste a GitHub repo and get a live React site.
-A build queue on PostgreSQL, isolated builds on AWS Fargate, atomic version switching with rollback and a Kafka log pipeline.
+**[DeployJS](https://github.com/suppiyush/deploy-js)**: turns a GitHub repo into a live React site.<br>
 `TypeScript` `Node.js` `PostgreSQL` `Kafka` `ClickHouse` `AWS`
 
-**[LLM Inference Gateway](https://github.com/suppiyush/llm-inference-gateway)**: puts several vLLM servers behind one OpenAI-compatible API.
-Token streaming, failover, circuit breakers and a fair queue, so one heavy user can't crowd out the others.
+**[LLM Inference Gateway](https://github.com/suppiyush/llm-inference-gateway)**: puts several LLM servers behind one OpenAI-compatible API.<br>
 `Python` `FastAPI` `vLLM` `Redis` `Prometheus`
 
-**[Flow](https://github.com/suppiyush/flow)**: a workflow automation platform, like a small n8n.
-Parallel steps, conditional branches, and signed webhooks that run once per event.
+**[Flow](https://github.com/suppiyush/flow)**: automates tasks with drag-and-drop workflows, like a small n8n.<br>
 `TypeScript` `Next.js` `PostgreSQL` `Inngest`
 
 ## Hackathons
