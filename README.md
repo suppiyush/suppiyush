@@ -1,6 +1,6 @@
 # Hi, I'm Piyush
 
-I'm a backend developer studying Computer & Communication Engineering, and I like building systems that keep working when things fail. Outside of code, I'm curious about science, finance and why people behave the way they do. I also buy books faster than I can read them.
+I'm a backend developer studying Communication & Computer Engineering, and I like building systems that keep working when things fail. Outside of code, I'm curious about science, finance and why people behave the way they do. I also buy books faster than I can read them.
 
 ## Contact
 
